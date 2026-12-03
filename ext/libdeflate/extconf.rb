@@ -4,10 +4,10 @@ dir_config('libdeflate')
 
 unless arg_config('--use-system-libraries', !!ENV['LIBDEFLATE_USE_SYSTEM_LIBRARIES'])
   require 'mini_portile2'
-  recipe = MiniPortileCMake.new('libdeflate', '1.18')
+  recipe = MiniPortileCMake.new('libdeflate', '1.27')
   recipe.files << {
-    url: 'https://github.com/ebiggers/libdeflate/archive/refs/tags/v1.18.tar.gz',
-    sha256: '225d982bcaf553221c76726358d2ea139bb34913180b20823c782cede060affd',
+    url: 'https://github.com/ebiggers/libdeflate/archive/refs/tags/v1.27.tar.gz',
+    sha256: 'ba2050017be82bac2b18b0bb0e27f1991fc2365cbe5ad5582e05371c617ab1cb',
   }
   recipe.configure_options << %w[
     -DCMAKE_POSITION_INDEPENDENT_CODE=ON
